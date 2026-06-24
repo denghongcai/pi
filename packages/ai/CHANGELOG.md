@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Fixed OpenAI Responses and Chat Completions adapters to pass custom fetch implementations to the OpenAI SDK client.
+
 ## [0.80.2] - 2026-06-23
 
 ### Changed
